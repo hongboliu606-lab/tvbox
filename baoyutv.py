@@ -2444,7 +2444,7 @@ class Spider(BaseSpider):
         if not proxy:
             proxy = "http://127.0.0.1:9978/proxy?do=py"
         if "siteKey=" not in proxy:
-            proxy += ("&" if "?" in proxy else "?") + "siteKey=baoyu"
+            proxy += ("&" if "?" in proxy else "?") + "siteKey=baoyutv"
         return proxy
     def _aijiao_pic(self, url):
         proxy = self._proxy_base()
