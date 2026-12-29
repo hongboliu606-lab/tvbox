@@ -188,6 +188,28 @@
       "quickSearch": 1,
       "filterable": 1,
       "changeable": 0
+    },
+    {
+      "key": "anwang",
+      "name": "🔞暗网天堂",
+      "type": 3,
+      "api": "./anwang.py",
+      "ext": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "baoyutv",
+      "name": "🔞鲍鱼tv",
+      "type": 3,
+      "api": "./baoyutv.py",
+      "ext": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0
     }
   ],
   "parses": [],
