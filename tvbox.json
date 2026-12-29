@@ -1,0 +1,196 @@
+{
+  "spider": "",
+  "wallpaper": "",
+  "sites": [
+    {
+      "key": "crdj91",
+      "name": "91成人短剧",
+      "type": 3,
+      "api": "./crdj91.py",
+      "ext": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "hongguohuang18",
+      "name": "🔞红果黄剧",
+      "type": 3,
+      "api": "./hongguohuang18.py",
+      "ext": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "duanjuone18",
+      "name": "🔞短剧one",
+      "type": 3,
+      "api": "./duanjuone18.py",
+      "ext": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "yesheduanju",
+      "name": "🔞夜社短剧",
+      "type": 3,
+      "api": "./yesheduanju.py",
+      "ext": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "jinguoduanju",
+      "name": "🔞禁果短剧",
+      "type": 3,
+      "api": "./jinguoduanju.py",
+      "ext": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "huangguo_ok",
+      "name": "🔞黄果短剧·Ok版",
+      "type": 3,
+      "api": "./huangguo_ok.py",
+      "ext": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "huangguoai",
+      "name": "🔞黄果短剧·AI版",
+      "type": 3,
+      "api": "./huangguoai.py",
+      "ext": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "crdj91_b",
+      "name": "🔞91成人短剧·另一版",
+      "type": 3,
+      "api": "./crdj91_b.py",
+      "ext": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "hongguoduanju",
+      "name": "红果短剧",
+      "type": 3,
+      "api": "./hongguoduanju.py",
+      "ext": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "huangdouduanju",
+      "name": "🔞黄豆短剧",
+      "type": 3,
+      "api": "./huangdouduanju.py",
+      "ext": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "yeguoduanju",
+      "name": "🔞野果短剧",
+      "type": 3,
+      "api": "./yeguoduanju.py",
+      "ext": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "chengguoduanju",
+      "name": "🔞橙果短剧",
+      "type": 3,
+      "api": "./chengguoduanju.py",
+      "ext": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "aisydj",
+      "name": "🔞AI深夜短剧",
+      "type": 3,
+      "api": "./aisydj.py",
+      "ext": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "dj51b",
+      "name": "🔞51短剧",
+      "type": 3,
+      "api": "./dj51b.py",
+      "ext": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "dj57",
+      "name": "🔞57短剧",
+      "type": 3,
+      "api": "./dj57.py",
+      "ext": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "madoucm2",
+      "name": "🔞麻豆传媒",
+      "type": 3,
+      "api": "./madoucm2.py",
+      "ext": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "dj2048",
+      "name": "🔞2048成人短剧",
+      "type": 3,
+      "api": "./dj2048.py",
+      "ext": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0
+    }
+  ],
+  "parses": [],
+  "flags": [],
+  "lives": []
+}
